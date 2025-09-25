@@ -1,0 +1,25 @@
+{
+  "name": "cypress-orangehrm-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/italooliveir/cypress-orangehrm-tests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/italooliveir/cypress-orangehrm-tests/issues"
+  },
+  "homepage": "https://github.com/italooliveir/cypress-orangehrm-tests#readme",
+  "devDependencies": {
+    "cypress": "^15.2.0"
+  }
+}
